@@ -1,4 +1,5 @@
 # User Manual
+
 ## Installation
 
 WHAT can run on Windows, Linux, or OS X computer operating systems. However, an executable version of the program is currently only produced for Windows. For the Linux and OS X platforms, the software can be run directly from the source code, provided that Python 2.7 and all the required third party packages are installed on the computer (Pyside, NumPy, matplotlib, xlrd).
