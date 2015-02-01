@@ -1,5 +1,3 @@
-
-***
 # User Manual
 
 ## Installation
@@ -15,4 +13,3 @@ The stand-alone executable for Windows 7 is distributed in a Zip archive that ca
 * a folder named Project where all input and output files used or created by WHAT are stored by default. In this folder are included samples of input and output files that provide a quick and convenient way to test and learn the various features of the program.
 
 Once the content of the Zip archive has been extracted, the program can be started directly from the WHAT.exe executable file that is contained withing the folder named WHAT. The software can conveniently run from any location on the computer or from any storage device without the need to install the program beforehand.
-***
