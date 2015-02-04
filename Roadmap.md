@@ -5,7 +5,8 @@
 | FEB 2015       | Estimate recharge from the MRC using the water-table fluctuation principle |
 | FEB 2015       | Run a FFT on water-level time series and plot the results |
 | JUL 2015       | Checking if accessing daily weather data of stations located in the U.S. is possible by connecting to the NOAA database API |
-|                | Link to the interface the option to change the hydrograph page size (the option is already present in the code). |
+|                | Add barometric response function calculation |
+|                | Add the option to change the hydrograph page size (the option is already present in the code). |
 |                | Implementation of a tool to automatically fit water-level time series to manual measurement |
 |                | Implementation of a tool to correct break in the water-level curve due to a change in the level logger depth of installation. |
 |                | Possibility to add multiple water-level time series on a same graph |
