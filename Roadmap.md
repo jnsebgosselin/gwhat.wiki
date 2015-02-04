@@ -1,2 +1,0 @@
-* Connect to the API of NOAA to access data from weather stations located in the U.S. (won't start working on that until at least june 2015).
-* Add Barometric Response Function Estimation (Prob. around may)
