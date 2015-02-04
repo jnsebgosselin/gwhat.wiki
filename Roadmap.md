@@ -1,4 +1,4 @@
-| DATE          |    Feature                                            |
+| DATE           |    FEATURES                                           |
 |:--------------:|-------------------------------------------------------|
 | In Progress    | Revamp of the interface for searching weather stations in the environmental database. |
 | In Progress    | WHAT documentation. |
