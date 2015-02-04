@@ -15,3 +15,4 @@
 |                | Add a correction for the underestimation of strong precipitation events in the fill gap procedure of missing daily weather data (see [Simolo et al., 2010](http://onlinelibrary.wiley.com/doi/10.1002/joc.1992/abstract)). |
 |                | For impossible to fill daily weather data (because all neighboring stations are empty), add the option to set precipitation to 0 and to estimate Air temperature with linear interpolation |
 |                | Add a feature to merge data of weather stations with different name, but located at the same location coordinate (or very close). |
+|                | Improve statistics computation from weather data time series (see [Toews et al., 2007](http://www.sciencedirect.com/science/article/pii/S0098300407000453))
