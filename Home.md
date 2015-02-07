@@ -6,6 +6,7 @@ Welcome to the WHAT wiki!
 |:--------------:|-------------------------------------------------------|
 | In Progress    | Revamp of the interface for searching weather stations in the environmental database. |
 | In Progress    | WHAT documentation. |
+| In Progress    | Adding the options to plot on yearly and daily time-scale, in addition to monthly time-scale |
 | In Progress    | Estimate recharge from the MRC using the water-table fluctuation principle. |
 | FEB 2015       | Run a FFT on water-level time series and plot the results. |
 | MAR 2015       | Recharge calculation from weather and water-level time series. |
