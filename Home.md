@@ -22,4 +22,5 @@ Welcome to the WHAT wiki!
 |                | For impossible to fill daily weather data (because all neighboring stations are empty), add the option to set precipitation to 0 and to estimate Air temperature with linear interpolation |
 |                | Add a feature to merge data of weather stations with different name, but located at the same location coordinate (or very close). |
 |                | Improve statistics computation from weather data time series (see [Toews et al., 2007](http://www.sciencedirect.com/science/article/pii/S0098300407000453))
+|                | Add an option to be able to plot only the weather data, or only the water-level time-series independently from one an other. |
 
