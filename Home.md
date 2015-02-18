@@ -25,3 +25,8 @@ Welcome to the WHAT wiki!
 |                | Add an option to be able to plot only the weather data, or only the water-level time-series independently from the other. |
 | Done 18/02/2015 | Added an option to change the datum of the water level time-series from Ground Surface (mbgs) to See Level (masl). Water Level must still be imported in WHAT in a mbgs format however. |
 
+## Known Issues
+
+** There is a problem in windows in version 4.1.4-beta to save the figure for the weather normals. As a temporary workaround, remove the .pdf or .svg extension that is added at the end of the filename before saving the figure. This bug will be fixed in nect version of WHAT.
+
+** Labels are not displayed properly if the water level tick labels have too much significant number, like 901.34 m. The label is pushed out of the frame.
