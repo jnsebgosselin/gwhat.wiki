@@ -23,5 +23,5 @@ Welcome to the WHAT wiki!
 |                | Add a feature to merge data of weather stations with different name, but located at the same location coordinate (or very close). |
 |                | Improve statistics computation from weather data time series (see [Toews et al., 2007](http://www.sciencedirect.com/science/article/pii/S0098300407000453))
 |                | Add an option to be able to plot only the weather data, or only the water-level time-series independently from the other. |
-| Done 18/02/2015 | Added an option to change the datum of the water level time-series from Ground Surface (mbgs) to See Level (masl). Water Level must still be inported in WHAT in a mbgs however. |
+| Done 18/02/2015 | Added an option to change the datum of the water level time-series from Ground Surface (mbgs) to See Level (masl). Water Level must still be imported in WHAT in a mbgs format however. |
 
