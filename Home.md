@@ -4,13 +4,13 @@ Welcome to the WHAT wiki!
 
 | DATE           |    FEATURES                                           |
 |:--------------:|-------------------------------------------------------|
-| In Progress    | Revamp of the interface for searching weather stations in the environmental database. |
-| In Progress    | WHAT documentation. |
-| In Progress    | Adding the options to plot on yearly and daily time-scale, in addition to monthly time-scale |
-| In Progress    | Estimate recharge from the MRC using the water-table fluctuation principle. |
-| FEB 2015       | Run a FFT on water-level time series and plot the results. |
-| MAR 2015       | Recharge calculation from weather and water-level time series. |
-| JUL 2015       | Checking if accessing daily weather data of stations located in the U.S. is possible by connecting to the NOAA database API |
+| JUN 2015 (v4.1.6-beta) | Revamp of the interface for searching weather stations in the environmental database. |
+| In Progress            | WHAT documentation. |
+| In Progress            | Adding the options to plot on yearly and daily time-scale, in addition to monthly time-scale |
+| JUN 2015 (v4.1.6-beta) | Estimate recharge from the MRC using the water-table fluctuation principle. |
+|                        | Run a FFT on water-level time series and plot the results. |
+|                        | Recharge calculation from weather and water-level time series. |
+|                        | Checking if accessing daily weather data of stations located in the U.S. is possible by connecting to the NOAA database API |
 |                | Add barometric response function calculation |
 |                | Add the option to change the hydrograph page size (the option is already present in the code). |
 |                | Implementation of a tool to automatically fit water-level time series to manual measurement |
