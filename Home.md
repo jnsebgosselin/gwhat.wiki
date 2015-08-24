@@ -12,7 +12,7 @@ Welcome to the WHAT wiki!
 |                     | Recharge calculation from weather and water-level time series. |
 |                     | Checking if accessing daily weather data of stations located in the U.S. is possible by connecting to the NOAA database API |
 |                     | Add barometric response function calculation |
-|                     | Add the option to change the hydrograph page size (the option is already present in the code). |
+|  DONE (v4.1.7-beta) | Add the option to change the hydrograph page size (the option is already present in the code). |
 |                     | Implementation of a tool to automatically fit water-level time series to manual measurement |
 |                     | Implementation of a tool to correct break in the water-level curve due to a change in the level logger depth of installation. |
 |                     | Possibility to add multiple water-level time series on a same graph |
