@@ -18,11 +18,7 @@ Create a new PR with the following TODO list:
 
 ### After publishing
 
+- Increase `version_info` with 'dev' in `__init__.py` and push directly to master
 - Build the new version on ReadTheDocs.
 - Change the default version on ReadTheDocs.
-- Increase `version_info` with 'dev' in `__init__.py` and push directly to master
-
-
-
-
 
