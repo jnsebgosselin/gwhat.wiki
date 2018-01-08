@@ -4,7 +4,7 @@ Welcome to the GWHAT wiki!
 
 ### Before publishing
 
-- Increase release version in `__init__.py`
+- Increase release version and date in `__init__.py`
 - Increase release version in the `Splash`
 - Increase release version in the `Banner`
 - Increase release version in `conf.py` for documentation
