@@ -1,6 +1,6 @@
 Welcome to the GWHAT wiki!
 
-## New update step-by-step instruction.
+## Releasing a new version step-by-step instruction.
 
 ### Before publishing
 
