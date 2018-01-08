@@ -5,7 +5,7 @@ Welcome to the GWHAT wiki!
 ### Before publishing
 
 - Increase `version_info` and `__date__` in `__init__.py`
-- Increase release version in the `Splash`
+- Increase release version in `Splash.png` and `Splash.svg` using Inkscape
 - Increase release version in the `Banner`
 - Increase release version in `conf.py` for documentation
 
