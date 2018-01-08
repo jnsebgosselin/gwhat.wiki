@@ -1,4 +1,4 @@
-Welcome to the WHAT wiki!
+Welcome to the GWHAT wiki!
 
 ## New update step-by-step instruction.
 
