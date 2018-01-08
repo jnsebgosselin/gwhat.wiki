@@ -4,13 +4,17 @@ Welcome to the GWHAT wiki!
 
 ### Before publishing
 
+Create a new PR with the followinf TODO list:
+
 - Increase `version_info` and `__date__` in `__init__.py`
 - Increase release version in `Splash.png` and `Splash.svg` using Inkscape
 - Increase release version in the `Banner`
 - Increase release version in `conf.py` for documentation
 
+### When publishing
+
 - Run [build_gwhat_on_windows.bat](https://github.com/jnsebgosselin/gwhat/blob/master/releases/build_gwhat_on_windows.bat)
-- Zip the distribution folder and publish it.
+- Zip the distribution folder and publish it on GitHub.
 
 ### After publishing
 
