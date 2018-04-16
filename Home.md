@@ -4,7 +4,7 @@ Welcome to the GWHAT wiki!
 
 ### Before publishing
 
-Create a new PR with the following TODO list:
+Create a new PR named `PR: Release version x` and including the following TODO list:
 
 - Increase `version_info` and `__date__` in `__init__.py`
 - Increase release version in `Splash.png` and `Splash.svg` using Inkscape
