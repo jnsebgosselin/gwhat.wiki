@@ -14,12 +14,16 @@ Create a new PR named `PR: Release version x` and including the following TODO l
 
 ### When publishing
 
-- Run [build_gwhat_on_windows.bat](https://github.com/jnsebgosselin/gwhat/blob/master/releases/build_gwhat_on_windows.bat)
-- Zip the distribution folder and publish it on GitHub.
+- [ ] Once AppVeyor has finish building on the PR opened for this release, download the GWHAT binary packaged by AppVeyor with PyInstaller.
+- [ ] Check that the AppVeyor binary does not trigger a false positive in Microsoft Defender.
+- [ ] Sign the GWHAT binary.
+- [ ] Merge the pull request.
+- [ ] Add the Zip package to a new release draft on GitHub.
+- [ ] Publish the release (this must be done AFTER the pull request has been merge).
 
 ### After publishing
 
-- Increase `version_info` with 'dev' in `__init__.py` and push directly to master
-- Build the new version on ReadTheDocs.
-- Change the default version on ReadTheDocs.
+- [ ] Increase `version_info` with 'dev' in `__init__.py` and push directly to master
+- [ ] Build the new version on ReadTheDocs.
+- [ ] Change the default version on ReadTheDocs.
 
