@@ -1,6 +1,6 @@
 In order for this to work on Windows 10, you need to:
 
-- Install `Numpy == 1.19.*` with `pip` 
+- Install the required version of `Numpy` with `pip` 
 - Install `Cython` with `pip`
 - Install Visual Studio IDE 2017 (https://visualstudio.microsoft.com/)
 - From the Visual Studio IDE 2017 intaller:
