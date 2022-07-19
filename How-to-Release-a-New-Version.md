@@ -10,7 +10,6 @@ Create a new PR named `PR: Release version x` and including the following TODO l
 - [ ]  Increase `GWHAT_VERSION` in `appveyor.yml`
 - [ ]  Increase release version in `conf.py` for documentation
 - [ ]  Increase release version in `Splash.png` and `Splash.svg` using Inkscape
-- [ ]  Increase release version in the `Banner`
 
 ### When publishing
 
